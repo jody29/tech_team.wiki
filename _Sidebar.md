@@ -1,7 +1,9 @@
 ## Design
-:musical_score: [Concept](https://github.com/jody29/tech_team/wiki/Concept)
+:bulb: [Concept](https://github.com/jody29/tech_team/wiki/Concept)
 
 :left_right_arrow: [Flowchart](https://github.com/jody29/tech_team/wiki/Flowchart) 
+
+:pencil2: [Design & Styling](https://github.com/jody29/tech_team/wiki/Concept#%EF%B8%8F-design--styling)
 
 ## Features
 
