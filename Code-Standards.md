@@ -1,3 +1,6 @@
+# Code Standards
+We decided to set some Code Standards for **HTML, CSS and JavaScript**. This will make our code more consistent and easy to re-use. We will use a linter and formatter which will guide us to use these code standards.
+
 ## Javascript
 * When defining a variable, we will only use **let** or **const**
 * Functions and Variables are written in **camelCase**
