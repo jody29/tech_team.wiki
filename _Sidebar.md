@@ -11,6 +11,8 @@
 :closed_lock_with_key: [Code Standards](https://github.com/jody29/tech_team/wiki/Code-Standards)
 
 ## Technology
+:computer: [Templating Engine](https://github.com/jody29/tech_team/wiki/Templating-Engine)
+
 :package: [NPM Packages](https://github.com/jody29/tech_team/wiki/NPM-Packages)
 
 ## Topics
