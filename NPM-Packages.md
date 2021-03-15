@@ -1,0 +1,19 @@
+## Dependencies
+* bcrypt
+* body-parser
+* dotenv
+* dotenv-expand
+* ejs
+* express
+* express-session
+* mongodb
+* multer
+* session
+* socket.io
+
+## DevDependencies
+* eslint
+* eslint-config-airbnb-base
+* eslint-plugin-import
+* nodemon
+* prettier
