@@ -7,7 +7,8 @@
 * For strings we will use **single quotes**
 * We will maintain a **tab width** of 4 spaces
 
-
 ## CSS
+* We write our css **mobile first**
+* We will prevent to use **!important**
 
 ## HTML
