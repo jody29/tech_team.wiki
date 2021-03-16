@@ -10,7 +10,7 @@
 ## Code Standards
 :closed_lock_with_key: [Code Standards](https://github.com/jody29/tech_team/wiki/Code-Standards)
 
-[Git strategy](https://github.com/jody29/tech_team/wiki/Git-strategy)
+:eggplant: [Git strategy](https://github.com/jody29/tech_team/wiki/Git-strategy)
 
 ## Technology
 :computer: [Templating Engine](https://github.com/jody29/tech_team/wiki/Templating-Engine)
