@@ -21,3 +21,4 @@ A rate limiting solution measures the amount of time between each request from e
 ## Used sources
 * https://www.cloudflare.com/en-gb/learning/bots/what-is-rate-limiting/
 * https://xtrp.io/blog/2021/01/11/rate-limiting-and-rate-slowing-down-in-expressjs-in-3-minutes/
+* https://www.npmjs.com/package/express-rate-limit
