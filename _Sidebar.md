@@ -6,8 +6,20 @@
 :pencil2: [Design & Styling](https://github.com/jody29/tech_team/wiki/Concept#%EF%B8%8F-design--styling)
 
 ## Features
+[Register](https://github.com/jody29/tech_team/wiki/Feature:-Register)
 
 [Log in](https://github.com/jody29/tech_team/wiki/Feature:-Log-in)
+
+[Like/dislike match](https://github.com/jody29/tech_team/wiki/Feature:-Like-dislike-match)
+
+[Remove match](https://github.com/jody29/tech_team/wiki/Feature:-Remove-match)
+
+[Chat](https://github.com/jody29/tech_team/wiki/Feature:-Chat)
+
+[Spotify API](https://github.com/jody29/tech_team/wiki/Feature:-Spotify-API)
+
+
+
 
 ## Code Standards
 :closed_lock_with_key: [Code Standards](https://github.com/jody29/tech_team/wiki/Code-Standards)
