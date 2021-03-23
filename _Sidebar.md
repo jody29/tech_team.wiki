@@ -13,10 +13,11 @@
 :page_facing_up:  [Git strategy](https://github.com/jody29/tech_team/wiki/Git-strategy)
 
 ## Technology
-:computer: [Templating Engine](https://github.com/jody29/tech_team/wiki/Templating-Engine)
-
+:computer: [Templating Engine](https://github.com/jody29/tech_team/wiki/Templating-Engine)   
+   
 :package: [NPM Packages](https://github.com/jody29/tech_team/wiki/NPM-Packages)
 
 ## Topics
-:envelope: [Implement real-time data](https://github.com/jody29/tech_team/wiki/Implement-real-time-data)    
+:envelope: [Implement real-time data](https://github.com/jody29/tech_team/wiki/Implement-real-time-data)
+    
 :hand:[Rate-limiter at log in](https://github.com/jody29/tech_team/wiki/Sophie's-topic)
