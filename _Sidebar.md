@@ -7,6 +7,8 @@
 
 ## Features
 
+[Log in](https://github.com/jody29/tech_team/wiki/Feature:-Log-in)
+
 ## Code Standards
 :closed_lock_with_key: [Code Standards](https://github.com/jody29/tech_team/wiki/Code-Standards)
 
