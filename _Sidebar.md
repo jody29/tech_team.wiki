@@ -38,4 +38,4 @@
     
 :hand:[Rate-limiter at log in](https://github.com/jody29/tech_team/wiki/Sophie's-topic)
 
-:closed_lock_with_key:[Password Hashing]()
+:closed_lock_with_key:[Password Hashing](https://github.com/jody29/tech_team/wiki/Topic:-Password-hashing)
