@@ -1,3 +1,5 @@
+_This topic was chosen by Bas to implement into the app._
+
 ## What is password hashing?
 When a password as been `hashed` it means that the original text has been scrambled into a long string of random characters.
 
