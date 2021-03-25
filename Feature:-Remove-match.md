@@ -1,3 +1,5 @@
+_This part of the app was worked on by Sophie_
+
 # Remove match
 **Job story this solved**     
 When I have saved someone I don't want to get to know afterwards, I want to remove this person from the list, so I can get to know other people.
