@@ -39,6 +39,6 @@ Sometimes your friends do not like the same music as you do. That means they do 
 
 
 ## ✏️ Design & styling
-![Picture of styleguide](https://github.com/Sophievanderburg/blok-tech/wiki/images/style.png)
+![Picture of styleguide](https://github.com/jody29/tech_team/wiki/images/style_guide.png)
 
 
