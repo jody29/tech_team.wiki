@@ -14,9 +14,37 @@ A rate limiting solution measures the amount of time between each request from e
 ![picture rate limiting](https://xtrp.io/api/content/static_files/rate-limiting-and-rate-slowing-down-in-expressjs-in-3-minutes/ratelimit.jpg)
 
 
-## How we are going to use it
-### At the log-in form
+## How we used it
+We used the rate-limiter at the log in form. With the npm-package Express Rate Limit, you can set a limit of request that can be done in a certain time.    
 
+
+The code we used:
+``` js
+const limiter = rateLimit({
+    windowMs: 3 * 60 * 1000, // 3 minutes
+    max: 3, // limit is 3, so at the 4th request it will block
+    onLimitReached: (req, res, options) => {
+        res.render('pages/login', {
+            title: 'Login Page',
+            message: 'You have sent too manny wrong requests. Please try again in 3 minutes.',
+        })
+      },
+    handler: (req, res, options) => {
+        res.render('pages/login', {
+            title: 'Login Page',
+            message: 'Please try again in 3 minutes.',
+        })
+      },
+  });
+
+router.use('/login',limiter);
+```
+An explanation:    
+* ``windowMs`` is that certain time I was talking about. In this case I set it to 3 minutes.    
+* ``max`` is the number of requests that are allowed. In this case 3, so it will block at the fourth request in that certain time.    
+* ``onLimitReach`` will execute when the user has reached the limit for the first time.    
+* ``handler`` will execute every next time the user sends a request within the same time limit.    
+* By saying ``router.use('/login',limiter);``, it only sets a limit to requests that are sent to the ``/login`` URL
 
 ## Used sources
 * https://www.cloudflare.com/en-gb/learning/bots/what-is-rate-limiting/
