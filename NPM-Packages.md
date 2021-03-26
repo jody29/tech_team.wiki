@@ -1,14 +1,19 @@
 ## Dependencies
 * bcrypt
+* bluebird
 * body-parser
+* dateformat
 * dotenv
 * dotenv-expand
 * ejs
 * express
+* express-rate-limit
 * express-session
 * mongodb
 * multer
+* node-spotidy-api
 * session
+* slug
 * socket.io
 
 ## DevDependencies
