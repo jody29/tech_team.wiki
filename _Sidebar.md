@@ -16,11 +16,6 @@
 
 [Chat](https://github.com/jody29/tech_team/wiki/Feature:-Chat)
 
-[Spotify API](https://github.com/jody29/tech_team/wiki/Feature:-Spotify-API)
-
-
-
-
 ## Code Standards
 :closed_lock_with_key: [Code Standards](https://github.com/jody29/tech_team/wiki/Code-Standards)
 
@@ -40,4 +35,4 @@
 
 :closed_lock_with_key:[Password Hashing](https://github.com/jody29/tech_team/wiki/Topic:-Password-hashing)
 
-[API](https://github.com/jody29/tech_team/wiki/Feature:-Spotify-API)
+[Implement API data](https://github.com/jody29/tech_team/wiki/Feature:-Spotify-API)
