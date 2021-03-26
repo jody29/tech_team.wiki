@@ -9,6 +9,7 @@
 * express
 * express-rate-limit
 * express-session
+* method-override
 * mongodb
 * multer
 * node-spotidy-api
