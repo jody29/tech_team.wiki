@@ -1,5 +1,7 @@
 _This part of the app was worked on by Bas_
 
+` Job story:  When I have created an account, I want to log in, so I can find new matches.`
+
 ## Login
 When the user opens the application the first screen that he or she will see will be the login screen. If a user has not yet have an account it can make one through the register [Read more about the register](https://github.com/jody29/tech_team/wiki/Feature:-Register).  
 
