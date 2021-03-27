@@ -1,3 +1,5 @@
+_This topic was chosen by Sophie to implement into the app._
+
 # Topic 8 - Use rate-limiter to protect against brute-force attacks
 
 ## About Rate Limiting?
