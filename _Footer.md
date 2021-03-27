@@ -1,1 +1,1 @@
-MuisMatch by [Bas Vugts](https://github.com/basv1996), [Djescho Mananga](https://github.com/Djescho), [Jody Lorist](https://github.com/jody29) & [Sophie van der Burg](https://github.com/sophievanderburg)
+MusicMatch by [Bas Vugts](https://github.com/basv1996), [Djescho Mananga](https://github.com/Djescho), [Jody Lorist](https://github.com/jody29) & [Sophie van der Burg](https://github.com/sophievanderburg)
