@@ -7,3 +7,8 @@ With the chat function the logged in user should be able to chat with the other 
 
 ![Schermafbeelding 2021-03-27 om 15 28 20](https://user-images.githubusercontent.com/66092262/112723909-14bbcc80-8f11-11eb-99c3-e9b4d9c204de.png)
 
+### Other functions on this page
+* Open profile of the other user
+* Remove profile from your matches
+* See the people you matched with
+
