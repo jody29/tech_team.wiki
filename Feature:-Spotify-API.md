@@ -4,7 +4,7 @@ _This part of the app was worked on by Djescho Mananga
 
 Our app is all about connecting people through their taste in music. To achieve this we've matched people based on their prefered music genres, but we wanted to take it a step further. We wanted the abiltiy for user to add their favourite music to their profiles. To make this feature dynamic, we wanted to make use of an API that would be able to provide us with cover art and track links, to add to the users profile page. 
 
-For this feature we've written the following jobstory: "When users are creating and editing their profiles, they have the abiltity to add and remove songs, to and from their profile page." 
+For this feature we've written the following jobstory: **_"When users are creating and editing their profiles, they have the abiltity to add and remove songs, to and from their profile page." _**
 
 Our first step to make this feature a reality was picking the correct API. We have chosen to use a Spotify API. Currently Spotify has the biggest userbase (35%), compared to other competitors like Apple Music(19%) or Amazon (11%). Thats why we've chosen Spotify as our streaming service provider. Now that we've decided what platform we're gonna use, it's time for me to find an API for that. I went on npmjs to find the 'node-spotify' API. It was the most used one and seemed quite simple to work with. Due to me not having much experience in coding, it seemed quite safe to choose the most populair one in case something went wrong; populair packages, have great support. To install this package you run the following script in your terminal: 
 
