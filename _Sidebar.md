@@ -6,33 +6,33 @@
 :pencil2: [Design & Styling](https://github.com/jody29/tech_team/wiki/Concept#%EF%B8%8F-design--styling)
 
 ## Features
-[Register](https://github.com/jody29/tech_team/wiki/Feature:-Register)
+:pencil: [Register](https://github.com/jody29/tech_team/wiki/Feature:-Register)
 
-[Log in](https://github.com/jody29/tech_team/wiki/Feature:-Log-in)
+:closed_lock_with_key:  [Log in](https://github.com/jody29/tech_team/wiki/Feature:-Log-in)
 
-[Like/dislike match](https://github.com/jody29/tech_team/wiki/Feature:-Like-dislike-match)
+:heart:  [Like/dislike match](https://github.com/jody29/tech_team/wiki/Feature:-Like-dislike-match)
 
-[Remove match](https://github.com/jody29/tech_team/wiki/Feature:-Remove-match)
+:x:  [Remove match](https://github.com/jody29/tech_team/wiki/Feature:-Remove-match)
 
-[Chat](https://github.com/jody29/tech_team/wiki/Feature:-Chat)
+:speech_balloon:  [Chat](https://github.com/jody29/tech_team/wiki/Feature:-Chat)
 
 ## Code Standards
-:closed_lock_with_key: [Code Standards](https://github.com/jody29/tech_team/wiki/Code-Standards)
+:closed_lock_with_key:  [Code Standards](https://github.com/jody29/tech_team/wiki/Code-Standards)
 
 :page_facing_up:  [Git strategy](https://github.com/jody29/tech_team/wiki/Git-strategy)
 
 ## Technology
-:computer: [Templating Engine](https://github.com/jody29/tech_team/wiki/Templating-Engine)   
+:computer:  [Templating Engine](https://github.com/jody29/tech_team/wiki/Templating-Engine)   
    
-:package: [NPM Packages](https://github.com/jody29/tech_team/wiki/NPM-Packages)
+:package:  [NPM Packages](https://github.com/jody29/tech_team/wiki/NPM-Packages)
 
-:floppy_disk: [Database structure](https://github.com/jody29/tech_team/wiki/Database-structure)
+:floppy_disk:  [Database structure](https://github.com/jody29/tech_team/wiki/Database-structure)
 
 ## Topics
 :envelope: [Implement real-time data](https://github.com/jody29/tech_team/wiki/Implement-real-time-data)
     
-:hand:[Rate-limiter at log in](https://github.com/jody29/tech_team/wiki/Sophie's-topic)
+:hand:  [Rate-limiter at log in](https://github.com/jody29/tech_team/wiki/Sophie's-topic)
 
-:closed_lock_with_key:[Password Hashing](https://github.com/jody29/tech_team/wiki/Topic:-Password-hashing)
+:closed_lock_with_key:  [Password Hashing](https://github.com/jody29/tech_team/wiki/Topic:-Password-hashing)
 
-[Implement API data](https://github.com/jody29/tech_team/wiki/Feature:-Spotify-API)
+:musical_note:  [Implement API data](https://github.com/jody29/tech_team/wiki/Feature:-Spotify-API)
