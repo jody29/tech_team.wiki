@@ -33,5 +33,3 @@ IMAGE
 ## Output
 
 Now it's time to show the user their added songs. Before a profile change gets submitted to the database, the full array of song objects gets added to the user profile object. When users load their (or someone elses) profile pages, i've used EJS loops and data filtration to display the song title, artists and cover art as a list on their screen. These list items are tapable, and will open the corresponding Spotify link, supercool for checking out someone else their tunes. I've made a little diagram underneath here to make it more clear how the page rendering works.
-
-IMAGE
