@@ -1,5 +1,10 @@
 # Our communication
 ## How we communicated during this project
+### Collaboration in GitHub
+
+
+### Evaluation of each others code
+
 
 
 
