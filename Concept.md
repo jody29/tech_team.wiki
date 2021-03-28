@@ -1,8 +1,8 @@
-## 🧑‍🤝‍🧑 Target audience 
+## Target audience 
 My target audience for this project are people who want to find other people to go to concerts/festivals with. The match is based on the music taste.<br />
 Sometimes your friends do not like the same music as you do. That means they do not enjoy the same concerts/festivals. You want to go to these events, but you know your friends won't have a good time. You do not want to bother your friends, so you are looking for people that will go with you and have a good time!  
 
-## 🔢 Jobstories
+## Jobstories
 1.  When I have created an account, I want to log in, so I can find new matches.
 2.  When I am new to the app, I want to let the app know what my music taste is, so I can find people with the same music taste.
 3.  When the app knows my music taste, I want to see possible matches, so I can get to know the people I think I like.
@@ -21,7 +21,7 @@ Sometimes your friends do not like the same music as you do. That means they do 
 |6| X             |               |           |         |
 |7|               | X             |           |         | 
 
-## ✅ Requirements list
+## Requirements list
 ### In general
 * Profiles of users (database)
 
@@ -38,7 +38,7 @@ Sometimes your friends do not like the same music as you do. That means they do 
    
 
 
-## ✏️ Design & styling
+## Design & styling
 ![Picture of styleguide](https://github.com/jody29/tech_team/wiki/images/style_guide.png)
 
 
