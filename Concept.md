@@ -1,5 +1,5 @@
 ## Target audience 
-My target audience for this project are people who want to find other people to go to concerts/festivals with. The match is based on the music taste.<br />
+Our target audience for this project are people who want to find other people to go to concerts/festivals with. The match is based on the music taste.<br />
 Sometimes your friends do not like the same music as you do. That means they do not enjoy the same concerts/festivals. You want to go to these events, but you know your friends won't have a good time. You do not want to bother your friends, so you are looking for people that will go with you and have a good time!  
 
 ## Jobstories
