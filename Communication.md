@@ -2,12 +2,22 @@
 ## How we communicated during this project
 ### Collaboration in GitHub
 
+**Branches**    
+To make our project organized and managable, we've decided to split all the apps feature into individual branches. This made individualy working on a feature much easier. To connect the different features together, we would merge each branch to a centralized developer branch. Here we could test everything and kill off the bugs. For deployment we would pull the bug-free development branch to the main  branch to deploy our app clean on Heroku. Any changes we would made after that would be done in de development branch to avoid our live application from crashing.
+
+**Issues**    
+Quite quickly into our team project, we discovered that meeting through teams was the best, and easiest way to communicate with each other. If we had any issues with our code we would meet up and fix everything together through screen share; eight eyes see more that two. Also we found that working together and checking each others work frequently helped everybody understand where we were in the process.
+
+**Projects**    
+At the start of our project we assigned a feature/page to each team member, so we could work on them individually. After we've first merged our separate features together, we re-assigned new tasks to each other to turn the app into one coherent piece. For all of the big app features we've used the project board. Due to a lot of small buggs, we've mostly delt with them together without assigning it to a specific team member.
+
+**Team meetings**    
+Every day (most times multiple times a day) we would meet up in Teams to work together on our app. We would discuss our progress, issues, bugs, and of course celebrate when your 10 hours of fixing one line of code finally pays off. This greatly helped our productivity, because there was always someone to help you. Also it makes the pain that coding causes us a lot more enjoyable :).
+
+<img width="100%" alt="Schermafbeelding 2021-03-29 om 13 28 58" src="https://user-images.githubusercontent.com/70486952/112830737-3cd33900-9093-11eb-8117-d0f6c8fa1dd3.png">
 
 ### Evaluation of each others code
-
-
-
-
+To make sure that our code would not break when we would merge or pull our features, we would check each others code. When someone did a pull request, we would all check the code and approve the merge. We did **not** enforce this trough making it required for us all to approve a pull request, so Jody could work later in the night. He would always communicate this and we were okay with this because Jody is experienced woking with GitHub and coding. Also, a lot of the code we wrote, we wrote together so commenting on pull request was not necessary.
 
 ## Individual reflection 
 ### Jody
