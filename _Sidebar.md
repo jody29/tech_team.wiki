@@ -1,3 +1,5 @@
+# Wiki table of contents
+
 :family_man_woman_boy_boy:   [Communication](https://github.com/jody29/tech_team/wiki/Communication)
 
 ## Design
