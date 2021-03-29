@@ -6,6 +6,10 @@ It works on every platform, browser or device, focusing equally on reliability a
 
 With sockets, when the server receives a new message it will send it to the client and notify them, bypassing the need to send requests between client and server. This means that when the client receives a new message, it will automatically showcase the message without having to reload the client.
 
+Socket.IO is composed of two parts:
+* A server that integrates with (or mounts on) the Node.JS HTTP Server socket.io
+* A client library that loads on the browser side socket.io-client
+
 ## How did we implemented this in our application?
 We wanted to create a chat function in our application, so that users can communicate in real-time with each other. We did this by using the socket.io module and library.  
 
