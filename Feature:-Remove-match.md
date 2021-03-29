@@ -14,15 +14,6 @@ On this page you see all you matches. If you have saved someone, but you changed
 ![Schermafbeelding 2021-03-27 om 16 16 40](https://user-images.githubusercontent.com/66092262/112725318-d7a70880-8f17-11eb-9cc4-2dcb34f5e41f.png)
 
 
-**Link to code**    
-* EJS: 
-* CSS: 
-* SCRIPT: 
-* ROUTE: 
-* INDEX.JS: 
- 
-
-
 
 
 
