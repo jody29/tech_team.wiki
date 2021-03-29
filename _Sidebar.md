@@ -14,7 +14,7 @@
 
 :closed_lock_with_key:  [Log in](https://github.com/jody29/tech_team/wiki/Feature:-Log-in)
 
-:heart:  [Like/dislike match](https://github.com/jody29/tech_team/wiki/Feature:-Like-dislike-match)
+:heart:  [Like match & Filtering](https://github.com/jody29/tech_team/wiki/Feature:-Like-match-&-Filtering)
 
 :x:  [Remove match](https://github.com/jody29/tech_team/wiki/Feature:-Remove-match)
 
