@@ -1,8 +1,7 @@
 _This part of the app was worked on by Sophie_
 
-# Remove match
-**Job story this solved**     
-When I have saved someone I don't want to get to know afterwards, I want to remove this person from the list, so I can get to know other people.
+# Remove match    
+> When I have saved someone I don't want to get to know afterwards, I want to remove this person from the list, so I can get to know other people.
 
 On this page you see all you matches. If you have saved someone, but you changed your mind, you are able to remove then form you macthes list. You can do so by clicking on the remove button. You need to confirm that you want to remove this person. When you do, it will remove him/her.
 
