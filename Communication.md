@@ -27,7 +27,8 @@ If I look back at the past 7 weeks, I think that i made a lot of progress. Durin
 I believe that we all made a great effort into this web app. We had a lot of minor problems and a hard time with bug fixing. But we stuck through it and helped each other tremendously. I am relieved with the end result of our product. The team had a great chemistry and there were no irritations between the team mates. I would like to work with these teammates in the future when possible.
 
 ### Djescho
-Djescho types something here
+Because assessment one was a bit of a disaster for me, I did not look out to the team part of this semester at all. The opposite became true. I coudn't wish fir a beter, our communications were very much on point and no questions were left un answered. Everybody got treated the same, if u knew a lot about coding or not and I think that that was one of our major strengths. Because we constantly worked together, it created an environment where we were constantly helping each other and discuss every litte change and bug. Because this course is pretty difficult and very time consuming, it was very nice to work in a team who knows exactly how you feel. If we were down because our feature still wound't work after 4 hours, we could cheer each other up and continue with some fresh motivation.
+I am very proud of myself, but also at all of my teammates. I truly belive that whitout them, i would not have passed this course (and still had my sanity).
 
 ### Sophie
 First, I just want to say that I am really proud of all of us. We put blood, sweat and tears in this project and I think the result is really good! I never would have thought 7 weeks ago I could do this. I liked working with this group, because we lift each other up. Everyone has their own strength, which allowed us to make a multifunctional web-application    
