@@ -49,6 +49,6 @@ An explanation:
 * By saying ``router.use('/login',limiter);``, it only sets a limit to requests that are sent to the ``/login`` URL
 
 ## Used sources
-* https://www.cloudflare.com/en-gb/learning/bots/what-is-rate-limiting/
-* https://xtrp.io/blog/2021/01/11/rate-limiting-and-rate-slowing-down-in-expressjs-in-3-minutes/
-* https://www.npmjs.com/package/express-rate-limit
+* What Is Rate Limiting? | Rate Limiting and Bots. (n.d.). Cloudfare. Retrieved March 25, 2021, from https://www.cloudflare.com/en-gb/learning/bots/what-is-rate-limiting/
+* Romualdo, G. (2021, January 11). How to Set Up Rate Limiting and Rate Slowing Down in Express.js. Xtrp. https://xtrp.io/blog/2021/01/11/rate-limiting-and-rate-slowing-down-in-expressjs-in-3-minutes/
+* nfriedly. (n.d.). Express Rate Limit. Npm. Retrieved March 25, 2021, from https://www.npmjs.com/package/express-rate-limit
