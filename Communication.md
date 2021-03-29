@@ -21,7 +21,7 @@ To make sure that our code would not break when we would merge or pull our featu
 
 ## Individual reflection 
 ### Jody
-Jody types something here
+If I look back at the past 7 weeks, I think that i made a lot of progress. During the past 2 weeks i really had a lot of fun with this team. I think we all contributed our part for this application, and everyone really did his best to make sure that this application is where it is now. I really wouldn't mind if I had to work in this team again.
 
 ### Bas
 I believe that we all made a great effort into this web app. We had a lot of minor problems and a hard time with bug fixing. But we stuck through it and helped each other tremendously. I am relieved with the end result of our product. The team had a great chemistry and there were no irritations between the team mates. I would like to work with these teammates in the future when possible.
