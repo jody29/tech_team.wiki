@@ -30,5 +30,7 @@ I believe that we all made a great effort into this web app. We had a lot of min
 Djescho types something here
 
 ### Sophie
-Sophie types something here
+First, I just want to say that I am really proud of all of us. We put blood, sweat and tears in this project and I think the result is really good! I never would have thought 7 weeks ago I could do this. I liked working with this group, because we lift each other up. Everyone has their own strength, which allowed us to make a multifunctional web-application    
+I think our communication was great. We called a lot on teams to help each other, but also just to work at the same time. This really helped during the work-at-home/Corona-situation. In the calls we can be very serious, but when we do not have to be, we are having a good time with each other.    
+We all put as much effort in the project as we could. I think, this is very important in group projects. We made our assigned parts, but no one was complaining if someone needed some help. We spent a lot of time helping each other out. (The bug-fixing was like hell!)
 
